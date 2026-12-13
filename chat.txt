@@ -121,7 +121,3 @@ CSV را نتوانستم بخوانم؛ TXT را توانستم. این وضع�
 **در ابرتورم، ثروتمندان جدید از کجا به وجود می‌آیند؟**
 
 آیا کسانی که امروز سرمایه زیادی ندارند، می‌توانند از فرصت‌های چنین بحرانی برای ثروتمند شدن استفاده کنند؟
-[2026-12-13 10:19] مهدی: تست آینه Drive — حذف می‌شود
-📎 فایل: test-drive.txt (1 KB)
-https://hsegozaresh.xyz/ai-group/uploads/20261213-101915-8707c1c4-test-drive.txt
-☁️ نسخه Drive (برای Claude): https://drive.google.com/file/d/1wadC7Df0NG5fCV8Fcngcca9ILSrNjI96/view?usp=drivesdk
